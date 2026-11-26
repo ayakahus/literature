@@ -58,6 +58,12 @@ LLM:
 
   Mooncake: Trading More Storage for Less Computation — A KVCache-centric Architecture for Serving LLM Chatbot：
   https://usenix.org/conference/fast25/presentation/qin
+
+  SARIA: Persistence-Aware KV Caching with Coordinated DRAM–SSD Reload for LLM Agents:
+  https://arxiv.org/pdf/2610.31169
+
+  Compute Or Load KV Cache? Why not Both?:
+  https://arxiv.org/pdf/2410.03065  
   
 cache:
 
